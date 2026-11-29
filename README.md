@@ -113,6 +113,7 @@ Real-time step tracking across IoT, mobile, and web.
 
 ## 📜 Certifications
 
+- **AWS Academy Graduate - Cloud Foundations - Training Badge** (2026), Amazon Web Services (AWS)
 - **MongoDB Aggregation Fundamentals** (2025), MongoDB
 - **From Relational Model (SQL) to MongoDB's Document Model** (2025), MongoDB
 - **Introduction to Deep Learning with PyTorch** (2025), DataCamp
